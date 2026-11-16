@@ -46,6 +46,8 @@ modules:
         - steam-devices
         - tailscale
         - ghostty
+        - libgda
+        - libgda-sqlite
 
   - type: default-flatpaks
     configurations:
@@ -66,7 +68,6 @@ modules:
           - org.gnome.Decibels
           - org.gnome.World.PikaBackup
           - com.stremio.Stremio
-          - io.github.cleomenezesjr.Serigy
           - io.github.flattool.Ignition
           - md.obsidian.Obsidian
           - net.nokyan.Resources
@@ -102,5 +103,6 @@ modules:
       - AppIndicator and KStatusNotifierItem Support
       - Caffeine
       - Bluetooth Battery Meter
+      - Copyous
 
   - type: signing # this sets up the proper policy & signing files for signed images to work fully
