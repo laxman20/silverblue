@@ -79,6 +79,14 @@ modules:
           - io.github.idescriptor.iDescriptor
           - com.jeffser.Nocturne
           - org.nicotine_plus.Nicotine
+      - scope: system
+        notify: false
+        repo:
+          url: https://dl.flatpark.org/flatpark.flatpakrepo
+          name: flatpark
+          title: FlatPark
+        install:
+          - com.nuvio.media.desktop
       - scope: user # Also add Flathub user repo, but no user packages
         notify: false
       - scope: system
