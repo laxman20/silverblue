@@ -79,6 +79,7 @@ modules:
           - io.github.idescriptor.iDescriptor
           - com.jeffser.Nocturne
           - org.nicotine_plus.Nicotine
+          - net.cozic.joplin_desktop
       - scope: system
         notify: false
         repo:
