@@ -48,7 +48,7 @@ modules:
         - ghostty
         - libgda
         - libgda-sqlite
-        - zellij
+        - jetbrains-mono-fonts-all
 
   - type: default-flatpaks
     configurations:
