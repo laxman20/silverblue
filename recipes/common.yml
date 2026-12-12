@@ -48,6 +48,7 @@ modules:
         - ghostty
         - libgda
         - libgda-sqlite
+        - zellij
 
   - type: default-flatpaks
     configurations:
