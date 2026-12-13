@@ -51,6 +51,7 @@ modules:
         - jetbrains-mono-fonts-all
         - alacritty
         - zellij
+        - rex
 
   - type: default-flatpaks
     configurations:
