@@ -45,12 +45,9 @@ modules:
         - distrobox
         - steam-devices
         - tailscale
-        - ghostty
         - libgda
         - libgda-sqlite
         - jetbrains-mono-fonts-all
-        - alacritty
-        - zellij
         - rex
 
   - type: default-flatpaks
