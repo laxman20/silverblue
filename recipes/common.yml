@@ -49,6 +49,8 @@ modules:
         - libgda
         - libgda-sqlite
         - jetbrains-mono-fonts-all
+        - alacritty
+        - zellij
 
   - type: default-flatpaks
     configurations:
