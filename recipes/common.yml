@@ -41,6 +41,8 @@ modules:
         - fish
         - chezmoi
         - ripgrep
+        - fd-find
+        - fzf
         - wl-clipboard
         - distrobox
         - steam-devices
