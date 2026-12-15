@@ -83,6 +83,7 @@ modules:
           - com.jeffser.Nocturne
           - org.nicotine_plus.Nicotine
           - net.cozic.joplin_desktop
+          - io.github.maniacx.BudsLink
       - scope: system
         notify: false
         repo:
